@@ -1,0 +1,6 @@
+client_rel_s,server_rel_s,client,server,delta_us
+0.0000000,0.0000104,ArmouryCrate.UserSessionHelper.exe,WpnUserService,10.4
+1.0671701,1.0672062,ArmouryCrate.UserSessionHelper.exe,WpnUserService,36.1
+2.1273255,2.1273334,ArmouryCrate.UserSessionHelper.exe,WpnUserService,7.9
+3.1749627,3.1749733,ArmouryCrate.UserSessionHelper.exe,WpnUserService,10.6
+4.2234802,4.2234903,ArmouryCrate.UserSessionHelper.exe,WpnUserService,10.1
